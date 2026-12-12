@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NKS01X/NKS01X/main/assets/port-dusk.svg">
-  <img src="./assets/port-day.svg" width="100%" alt="Nikhil Kumar Singh, Full-Stack AI Engineer. A cat watches the NKS01X ship as a crane moves a container over the harbor.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NKS01X/NKS01X/c5a217810bf349ad88461accf62376dabaedc785/assets/port-dusk.svg">
+  <img src="https://raw.githubusercontent.com/NKS01X/NKS01X/c5a217810bf349ad88461accf62376dabaedc785/assets/port-day.svg" width="100%" alt="Nikhil Kumar Singh, Full-Stack AI Engineer. A cat watches the NKS01X ship as a crane moves a container over the harbor.">
 </picture>
 
 <p align="center">
@@ -9,7 +9,7 @@
   <a href="https://github.com/NKS01X?tab=repositories">Repositories</a>
 </p>
 
-I’m **Nikhil**. I build distributed systems and developer tools in **Go** and **Rust**. I wrote [Vortex](https://github.com/NKS01X/Vortex) to manage containers, [vortex-proxy](https://github.com/NKS01X/vortex-proxy) to route traffic, and [Kind DB](https://github.com/NKS01X/Kind-DB) to keep the two in sync.
+I’m **Nikhil**, a **Full-Stack AI Engineer**. I build distributed systems and developer tools in **Go** and **Rust**. I wrote [Vortex](https://github.com/NKS01X/Vortex) to manage containers, [vortex-proxy](https://github.com/NKS01X/vortex-proxy) to route traffic, and [Kind DB](https://github.com/NKS01X/Kind-DB) to keep the two in sync.
 
 ### From one container to three
 
