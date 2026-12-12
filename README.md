@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NKS01X/NKS01X/main/assets/port-dusk.svg">
-  <img src="./assets/port-day.svg" width="100%" alt="Nikhil Kumar Singh, Backend and DevOps Engineer. A cat watches the NKS01X ship as a crane moves a container over the harbor.">
+  <img src="./assets/port-day.svg" width="100%" alt="Nikhil Kumar Singh, Full-Stack AI Engineer. A cat watches the NKS01X ship as a crane moves a container over the harbor.">
 </picture>
 
 <p align="center">
