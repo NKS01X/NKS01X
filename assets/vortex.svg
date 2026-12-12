@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="198" viewBox="0 0 150 66" role="img" aria-label="Vortex. Two new containers join the first.">
+<style>
+.name{fill:#182540;font:700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.flow{fill:#545f75;font:9px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media(prefers-color-scheme:dark){.name{fill:#f5f5ff}.flow{fill:#b9c4df}}
+.packet{transform:translateX(19px)}.right{transform:translateX(105px)}
+@media(max-width:190px){.name{font-size:16px;transform:translateY(9px)}.flow{display:none}}
+@media(prefers-reduced-motion:no-preference){
+ .crate{animation:grow 11s ease-in-out -3s infinite}.c1{animation-delay:-2.3s}
+ .packet{animation:move 3s linear infinite}
+ .left .packet{animation-delay:-1.5s}
+}
+@keyframes send{0%,100%,65%{opacity:1}32%{opacity:.27}}
+@keyframes grow{0%,9%,100%{opacity:0;transform:translateY(-5px)}14%,86%{opacity:1;transform:translateY(0)}94%{opacity:0;transform:translateY(-5px)}}
+@keyframes move{0%{transform:translateX(0);opacity:0}8%,39%{opacity:1}50%,100%{transform:translateX(36px);opacity:0}}
+</style>
+<path stroke="#8e94b0" stroke-dasharray="3 3" d="M0 18.5H40"/><path fill="#8e94b0" d="M37 15l5 3.5-5 3.5z"/>
+<g shape-rendering="crispEdges">
+<path fill="#182040" d="M74 21h1v13h-1ZM51 32h23v2h-23Z"/>
+<path fill="#fe6751" d="M51 23h2v8h-2ZM56 23h2v2h-2ZM60 23h1v8h-1ZM63 23h1v8h-1ZM66 23h1v8h-1ZM69 23h1v8h-1ZM72 23h1v8h-1ZM54 25h1v6h-1ZM57 25h1v6h-1Z"/>
+<path fill="#6d2a46" d="M58 23h1v8h-1ZM61 23h1v8h-1ZM64 23h1v8h-1ZM67 23h1v8h-1ZM70 23h1v8h-1ZM73 23h1v8h-1ZM55 25h1v6h-1Z"/>
+<path fill="#aa324b" d="M59 23h1v8h-1ZM62 23h1v8h-1ZM65 23h1v8h-1ZM68 23h1v8h-1ZM71 23h1v8h-1ZM53 25h1v6h-1ZM56 25h1v6h-1Z"/>
+<g fill="none" transform="translate(0 .5)">
+<path stroke="#182040" d="m75 33h24"/>
+<path stroke="#ffbb72" d="m51 21h23m-21 2h3"/>
+<path stroke="#fe6751" d="m51 22h23m-21 2h3m-5 7h1"/>
+<path stroke="#aa324b" d="m73 31h1"/>
+<path stroke="#c2414d" d="m52 31h21"/>
+</g>
+<g class="crate c0"><path fill="#166485" d="M83 23h1v8h-1ZM86 23h1v8h-1ZM89 23h1v8h-1ZM92 23h1v8h-1ZM95 23h1v8h-1ZM77 25h1v6h-1ZM80 25h1v6h-1Z"/>
+<path fill="#174768" d="M82 23h1v8h-1ZM85 23h1v8h-1ZM88 23h1v8h-1ZM91 23h1v8h-1ZM94 23h1v8h-1ZM97 23h1v8h-1ZM79 25h1v6h-1Z"/>
+<path fill="#182040" d="M98 21h1v12h-1Z"/>
+<path fill="#31b7ba" d="M75 23h2v8h-2ZM80 23h2v2h-2ZM84 23h1v8h-1ZM87 23h1v8h-1ZM90 23h1v8h-1ZM93 23h1v8h-1ZM96 23h1v8h-1ZM78 25h1v6h-1ZM81 25h1v6h-1Z"/>
+<g fill="none" transform="translate(0 .5)">
+<path stroke="#166485" d="m97 31h1"/>
+<path stroke="#182040" d="m75 32h23"/>
+<path stroke="#9ee0c3" d="m75 21h23m-21 2h3"/>
+<path stroke="#31b7ba" d="m75 22h23m-21 2h3m-5 7h1"/>
+<path stroke="#1e7c94" d="m76 31h21"/>
+</g></g><g class="crate c1"><path fill="#182040" d="M86 9h1v12h-1Z"/>
+<path fill="#734059" d="M71 11h1v8h-1ZM74 11h1v8h-1ZM77 11h1v8h-1ZM80 11h1v8h-1ZM83 11h1v8h-1ZM65 13h1v6h-1ZM68 13h1v6h-1Z"/>
+<path fill="#ed8f4d" d="M63 11h2v8h-2ZM68 11h2v2h-2ZM72 11h1v8h-1ZM75 11h1v8h-1ZM78 11h1v8h-1ZM81 11h1v8h-1ZM84 11h1v8h-1ZM66 13h1v6h-1ZM69 13h1v6h-1Z"/>
+<path fill="#4d334f" d="M70 11h1v8h-1ZM73 11h1v8h-1ZM76 11h1v8h-1ZM79 11h1v8h-1ZM82 11h1v8h-1ZM85 11h1v8h-1ZM67 13h1v6h-1Z"/>
+<g fill="none" transform="translate(0 .5)">
+<path stroke="#182040" d="m63 20h23"/>
+<path stroke="#734059" d="m85 19h1"/>
+<path stroke="#965756" d="m64 19h21"/>
+<path stroke="#ffe98b" d="m63 9h23m-21 2h3"/>
+<path stroke="#ed8f4d" d="m63 10h23m-21 2h3m-5 7h1"/>
+</g></g><g class="left"><g class="packet">
+ <path fill="#43396b" d="M-4 15h8v7h-8z"/><path fill="#ff7f52" d="M-3 16h6v5h-6z"/><path fill="#ffe1a3" d="M-3 16h6v1h-6zM-1 17h2v2h-2z"/>
+ </g></g>
+</g>
+<text class="name" x="75" y="48" text-anchor="middle">Vortex</text>
+<text class="flow" x="75" y="61" text-anchor="middle">1 → 3 replicas</text>
+</svg>

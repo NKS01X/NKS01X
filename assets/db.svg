@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="198" viewBox="0 0 150 66" role="img" aria-label="Kind DB. The state store streams a change.">
+<style>
+.name{fill:#182540;font:700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.flow{fill:#545f75;font:9px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media(prefers-color-scheme:dark){.name{fill:#f5f5ff}.flow{fill:#b9c4df}}
+.packet{transform:translateX(19px)}.right{transform:translateX(105px)}
+@media(max-width:190px){.name{font-size:16px;transform:translateY(9px)}.flow{display:none}}
+@media(prefers-reduced-motion:no-preference){
+ .led{animation:send 1.7s steps(2) infinite}
+ .packet{animation:move 3s linear infinite}
+ .left .packet{animation-delay:-1.5s}
+}
+@keyframes send{0%,100%,65%{opacity:1}32%{opacity:.27}}
+@keyframes grow{0%,9%,100%{opacity:0;transform:translateY(-5px)}14%,86%{opacity:1;transform:translateY(0)}94%{opacity:0;transform:translateY(-5px)}}
+@keyframes move{0%{transform:translateX(0);opacity:0}8%,39%{opacity:1}50%,100%{transform:translateX(36px);opacity:0}}
+</style>
+<path stroke="#8e94b0" stroke-dasharray="3 3" d="M0 18.5H47M103 18.5H150"/><path fill="#8e94b0" d="M44 15l5 3.5-5 3.5z"/>
+<g shape-rendering="crispEdges">
+<path fill="#182040" d="M75 1h1v2h-1ZM73 2h2v2h-2ZM76 2h2v2h-2ZM60 7h2v24h-2ZM89 7h2v24h-2ZM62 8h1v2h-1ZM88 8h1v2h-1ZM63 9h2v2h-2ZM86 9h2v2h-2ZM62 15h1v3h-1ZM88 15h1v3h-1ZM63 16h2v3h-2ZM86 16h2v3h-2ZM65 17h5v2h-5ZM81 17h5v2h-5ZM70 18h11v2h-11ZM62 23h1v3h-1ZM88 23h1v3h-1ZM63 24h2v3h-2ZM86 24h2v3h-2ZM65 25h5v2h-5ZM81 25h5v2h-5ZM70 26h11v2h-11Z"/>
+<path fill="#445790" d="M62 10h1v5h-1ZM63 11h2v5h-2ZM85 11h1v6h-1ZM84 12h1v5h-1ZM80 13h2v4h-2ZM82 14h2v3h-2ZM79 15h1v3h-1ZM74 16h5v2h-5ZM62 18h1v5h-1ZM63 19h2v5h-2ZM85 19h1v6h-1ZM84 20h1v5h-1ZM80 21h2v4h-2ZM82 22h2v3h-2ZM79 23h1v3h-1ZM74 24h5v2h-5ZM62 26h1v5h-1ZM63 27h2v5h-2ZM85 27h1v6h-1ZM84 28h1v5h-1ZM80 29h2v4h-2ZM82 30h2v3h-2ZM79 31h1v3h-1ZM74 32h5v2h-5Z"/>
+<path fill="#14acc9" d="M75 3h1v2h-1ZM68 12h1v5h-1ZM71 12h2v5h-2ZM73 13h1v4h-1ZM68 20h1v5h-1ZM71 20h2v5h-2ZM73 21h1v4h-1ZM68 28h1v5h-1ZM71 28h2v5h-2ZM73 29h1v4h-1Z"/>
+<path fill="#56e8e6" d="M74 4h1v2h-1ZM76 6h9v3h-9ZM68 7h8v3h-8ZM69 12h2v5h-2ZM69 20h2v5h-2ZM69 28h2v5h-2Z"/>
+<path fill="#fff8ce" d="M78 13h2v2h-2ZM78 21h2v2h-2ZM78 29h2v2h-2Z"/>
+<path fill="#2c345f" d="M88 10h1v5h-1ZM86 11h2v4h-2ZM88 18h1v5h-1ZM86 19h2v4h-2ZM88 26h1v5h-1ZM86 27h2v4h-2Z"/>
+<path fill="#348ccc" d="M65 11h1v5h-1ZM66 12h2v4h-2ZM74 13h4v3h-4ZM65 19h1v5h-1ZM66 20h2v4h-2ZM74 21h4v3h-4ZM65 27h1v5h-1ZM66 28h2v4h-2ZM74 29h4v3h-4Z"/>
+<path fill="#ffbc65" d="M82 12h2v2h-2ZM82 20h2v2h-2ZM82 28h2v2h-2Z"/>
+<g fill="none" transform="translate(0 .5)">
+<path stroke="#182040" d="m66 3h7m5 0h7M63 4h6m13 0h6M62 5h3m21 0h3M61 6h2m25 0h2m-25 4h4m13 0h4m-20 1h19m-12 1h5m-12 7h4m11 0h4m-12 1h5m-12 7h4m11 0h4m-12 1h5m-17 3h2m25 0h2m-28 1h3m21 0h3m-26 1h7m11 0h7m-22 1h19m-12 1h5"/>
+<path stroke="#445790" d="m79 12h3m4 3h2m-23 1h3m2 1h4m6 0h1m-2 3h3m4 3h2m-23 1h3m2 1h4m6 0h1m-2 3h3m4 3h2m-23 1h3m2 1h4m6 0h1"/>
+<path stroke="#14acc9" d="m69 4h5m2 0h6M65 5h3m13 0h5M63 6h1m21 0h3M62 7h1m23 0h3M63 8h1m21 0h3M65 9h3m13 0h5m-17 1h13"/>
+<path stroke="#56e8e6" d="m68 5h6m1 0h6M64 6h3m-4 1h2m20 0h1M64 8h4m8 1h5"/>
+<path stroke="#fff8ce" d="m67 6h9M65 7h3"/>
+<path stroke="#348ccc" d="m78 12h1m-1 3h1m-1 5h1m-1 3h1m-1 5h1m-1 3h1"/>
+</g>
+<path class="led" style="animation-delay:-0s" fill="#ff8453" d="M78 13h2v2h-2z"/><path class="led" style="animation-delay:-0.7s" fill="#ff8453" d="M78 21h2v2h-2z"/><path class="led" style="animation-delay:-1.4s" fill="#ff8453" d="M78 29h2v2h-2z"/><g class="left"><g class="packet">
+ <path fill="#43396b" d="M-4 15h8v7h-8z"/><path fill="#ff7f52" d="M-3 16h6v5h-6z"/><path fill="#ffe1a3" d="M-3 16h6v1h-6zM-1 17h2v2h-2z"/>
+ </g></g><g class="right"><g class="packet">
+ <path fill="#43396b" d="M-4 15h8v7h-8z"/><path fill="#ff7f52" d="M-3 16h6v5h-6z"/><path fill="#ffe1a3" d="M-3 16h6v1h-6zM-1 17h2v2h-2z"/>
+ </g></g>
+</g>
+<text class="name" x="75" y="48" text-anchor="middle">Kind DB</text>
+<text class="flow" x="75" y="61" text-anchor="middle">gRPC Watch</text>
+</svg>

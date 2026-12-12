@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="198" viewBox="0 0 150 66" role="img" aria-label="vortex-proxy. A radio mast counts requests.">
+<style>
+.name{fill:#182540;font:700 11px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.flow{fill:#545f75;font:9px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+@media(prefers-color-scheme:dark){.name{fill:#f5f5ff}.flow{fill:#b9c4df}}
+.packet{transform:translateX(19px)}.right{transform:translateX(105px)}
+@media(max-width:190px){.name{font-size:16px;transform:translateY(9px)}.flow{display:none}}
+@media(prefers-reduced-motion:no-preference){
+ .signal{animation:send 2.2s ease-in-out infinite}.sig1{animation-delay:.22s}.sig2{animation-delay:.44s}
+ .packet{animation:move 3s linear infinite}
+ .left .packet{animation-delay:-1.5s}
+}
+@keyframes send{0%,100%,65%{opacity:1}32%{opacity:.27}}
+@keyframes grow{0%,9%,100%{opacity:0;transform:translateY(-5px)}14%,86%{opacity:1;transform:translateY(0)}94%{opacity:0;transform:translateY(-5px)}}
+@keyframes move{0%{transform:translateX(0);opacity:0}8%,39%{opacity:1}50%,100%{transform:translateX(36px);opacity:0}}
+</style>
+<path stroke="#8e94b0" stroke-dasharray="3 3" d="M104 18.5H150"/>
+<g shape-rendering="crispEdges">
+<path fill="#182040" d="M72 8h1v2h-1ZM78 8h1v2h-1ZM72 11h1v2h-1ZM78 11h1v2h-1ZM72 15h1v3h-1ZM74 15h1v2h-1ZM76 15h1v2h-1ZM78 15h1v3h-1ZM70 18h1v5h-1ZM80 18h1v5h-1ZM69 22h1v2h-1ZM81 22h1v2h-1ZM68 24h1v5h-1ZM82 24h1v5h-1ZM67 27h1v4h-1ZM83 27h1v4h-1ZM66 29h1v2h-1ZM84 29h1v2h-1ZM63 31h2v3h-2ZM86 31h2v3h-2ZM65 32h21v2h-21Z"/>
+<path fill="#ff714b" d="M73 8h1v5h-1ZM76 8h2v5h-2ZM74 10h2v3h-2ZM73 15h1v3h-1ZM71 21h1v2h-1ZM69 26h1v3h-1Z"/>
+<path fill="#fff8ce" d="M74 8h2v2h-2Z"/>
+<path fill="#b34150" d="M77 15h1v3h-1ZM79 21h1v2h-1ZM81 26h1v3h-1ZM82 29h1v2h-1Z"/>
+<g fill="none" transform="translate(0 .5)">
+<path stroke="#182040" d="m75 6h1m-3 1h2m1 0h2m-7 3h1m7 0h1m-7 3h2m1 0h2m-6 1h2m1 0h1m1 0h2m-8 3h1m7 0h1m-9 2h9m-9 1h1m1 0h1m3 0h1m1 0h1m-8 1h1m1 0h3m1 0h1m-5 1h1m1 0h1m-6 1h1m1 0h1m3 0h1m1 0h1m-11 2h13m-12 1h1m1 0h2m3 0h2m1 0h1m-7 1h3m-5 1h3m1 0h3m-9 1h2m7 0h2m-13 1h2m11 0h1m-22 3h3m25 0h3"/>
+<path stroke="#ff714b" d="m75 7h1m-4 3h1m5 0h1m-4 3h1m-2 1h1m-3 6h1m-3 3h1m-3 6h1"/>
+<path stroke="#fff8ce" d="m71 18h9m-11 6h13"/>
+<path stroke="#b34150" d="m76 14h1m1 6h1m1 3h1"/>
+<path stroke="#6667aa" d="m65 31h21"/>
+</g>
+<path class="signal sig0" stroke="#ef5c43" stroke-width="2" fill="none" d="M68 7l-2 2v2l2 2 M82 7l2 2v2l-2 2"/><path class="signal sig1" stroke="#ff8652" stroke-width="2" fill="none" d="M63 5l-4 4v2l4 4 M87 5l4 4v2l-4 4"/><path class="signal sig2" stroke="#ffb04f" stroke-width="2" fill="none" d="M58 3l-6 6v2l6 6 M92 3l6 6v2l-6 6"/><g class="right"><g class="packet">
+ <path fill="#43396b" d="M-4 15h8v7h-8z"/><path fill="#ff7f52" d="M-3 16h6v5h-6z"/><path fill="#ffe1a3" d="M-3 16h6v1h-6zM-1 17h2v2h-2z"/>
+ </g></g>
+</g>
+<text class="name" x="75" y="48" text-anchor="middle">vortex-proxy</text>
+<text class="flow" x="75" y="61" text-anchor="middle">300 req/s</text>
+</svg>

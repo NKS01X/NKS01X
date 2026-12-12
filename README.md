@@ -1,80 +1,48 @@
-<h2 align="left">Hi 👋! My name is Nikhil and I'm a full-stack Developer</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NKS01X/NKS01X/main/assets/port-dusk.svg">
+  <img src="./assets/port-day.svg" width="100%" alt="Nikhil Kumar Singh, Backend and DevOps Engineer. A cat watches the NKS01X ship as a crane moves a container over the harbor.">
+</picture>
 
-###
+<p align="center">
+  <a href="https://www.iamnikhil.dev/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/NKS01X">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/NKS01X?tab=repositories">Repositories</a>
+</p>
 
-<img align="right" height="150" src="https://media1.tenor.com/m/wEJ9Zi8a72UAAAAd/wink-excited.gif" />
+I’m **Nikhil**. I build distributed systems and developer tools in **Go** and **Rust**. I wrote [Vortex](https://github.com/NKS01X/Vortex) to manage containers, [vortex-proxy](https://github.com/NKS01X/vortex-proxy) to route traffic, and [Kind DB](https://github.com/NKS01X/Kind-DB) to keep the two in sync.
 
-###
+### From one container to three
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="30" alt="rust logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="30" alt="graphql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="30" alt="redis logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo" />
-</div>
+Here’s how Vortex responds when an app jumps from **100 to 300 requests per second**.
 
-###
+<p align="center">
+  <a href="https://github.com/NKS01X/vortex-proxy"><img width="33%" src="./assets/proxy.svg" alt="vortex-proxy measures 300 requests per second"></a><a href="https://github.com/NKS01X/Kind-DB"><img width="33%" src="./assets/db.svg" alt="Kind DB streams the change over gRPC Watch"></a><a href="https://github.com/NKS01X/Vortex"><img width="33%" src="./assets/vortex.svg" alt="Vortex scales from one replica to three"></a>
+</p>
 
-<div align="left">
-  <a href="https://linkedin.com/in/NKS01X" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-  <a href="mailto:nikhilayush2020@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-  <a href="https://codeforces.com/profile/NKS01X" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Codeforces&logo=codeforces&label=&color=1f8acb&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="codeforces logo" />
-  </a>
-  <a href="https://leetcode.com/NKS01X" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LeetCode&logo=leetcode&label=&color=FFA116&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="leetcode logo" />
-  </a>
-</div>
+<details>
+<summary><b>Trace it in the code</b></summary>
 
-###
+1. Every second, the [Rust proxy](https://github.com/NKS01X/vortex-proxy/blob/46229a02dc9cb6e23306c62130788cf44635d7ff/src/main.rs#L164-L203) reads and resets the request counter, then writes the rate to Kind DB.
+2. [Kind DB](https://github.com/NKS01X/Kind-DB/blob/8063d625b470ca7e8732cf2eec83ea2ecf60c5fb/src/server.rs#L664-L686) sends the update to the Vortex daemon, which watches the `vortex:metrics:` prefix.
+3. The [Go daemon](https://github.com/NKS01X/Vortex/blob/4ed12013c5291e4c8ea04306bc82e8db3658ecc5/daemon/daemon.go#L95-L154) calculates `300 / 100 = 3` and queues a scaling job.
+4. The [control plane](https://github.com/NKS01X/Vortex/blob/4ed12013c5291e4c8ea04306bc82e8db3658ecc5/vortex-control-plane/vman/manager.go#L102-L140) sees one container running and starts two more.
 
-[![NKS01X's GitHub Stats](https://awesome-github-stats.azurewebsites.net/user-stats/NKS01X?cardType=octocat&theme=dark&preferLogin=false)](https://git.io/awesome-stats-card)
+</details>
 
-![NKS01X's Streak](https://github-readme-streak-stats.herokuapp.com/?user=NKS01X&theme=dark&hide_border=true)
+### Languages and build tools
 
-![NKS01X's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NKS01X&theme=dark&show_icons=true&hide_border=true&layout=compact)
+- **[Nikium](https://github.com/NKS01X/Nikium)** is my programming language. [Try it in the browser](https://www.nikium-playground.iamnikhil.dev/) or [read the interpreter](https://github.com/NKS01X/Nikium/tree/main/evaluator).
+- **[Vitis](https://github.com/NKS01X/Vitis)** uses indentation to spot independent build steps. [See how it builds Rust and Go in parallel](https://github.com/NKS01X/Vitis/blob/master/examples/rust-go/Vitisfile).
 
-![NKS01X's Graph](https://github-readme-activity-graph.vercel.app/graph?username=NKS01X&theme=dark&hide_border=true&bg_color=0d1117)
+Find me on [Codeforces](https://codeforces.com/profile/NKS01X) and [LeetCode](https://leetcode.com/u/NKS01X/).
 
-###
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=NKS01X&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7" />
-</div>
-
-###
+<details>
+<summary>Watch my contribution snake</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NKS01X/NKS01X/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NKS01X/NKS01X/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/NKS01X/NKS01X/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="A snake winds through my GitHub contribution graph" src="https://raw.githubusercontent.com/NKS01X/NKS01X/output/github-contribution-grid-snake-dark.svg" />
 </picture>
+
+</details>
